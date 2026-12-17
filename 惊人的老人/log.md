@@ -1674,3 +1674,8 @@ GTA6 的 30 帧取舍不能推广：日报自己也写了「射击/竞速/格斗
 - 刻意未连：状态模板 / 可破坏场景 / 对象池等虽有词面关联，但素材不足以撑起独立语义，未为凑数加链（How to Fish 页里已有一处 [[状态模板]] 的轻度关联，保留）。
 - 校验：88 篇 / raw 123 份 / 0 孤儿；How to Fish 9 出 7 入，动态物理权威 6 出 6 入。
 - 发布：未执行。
+
+## [2026-12-17] publish | 凭据恢复，发布成功
+
+- `git ls-remote origin` 探测通过；执行 `~/Documents/Alex-KB/scripts/publish.sh`：commit `6c8faa3`（14 files changed, 825 insertions(+), 14 deletions(-)），推送 `d39e10f..6c8faa3 main -> main`。
+- 本次推送含 How to Fish 联机实现 2 新页 + raw 收录 + 索引与 4 页反链改动；此前 12-16 的本地 ahead 也一并推上。
