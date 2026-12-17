@@ -2,7 +2,7 @@
 title: Concept Index
 type: index
 domain: 游戏圈
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 # 游戏圈知识库 — Concept Index
@@ -78,6 +78,8 @@ updated: 2026-12-15
 | [[跨代投资]] | pattern | 把当下选择和几十年后的结果绑定（CK3 联姻 vs 继承法）；延迟结算逼玩家自己推演 |
 | [[状态模板]] | concept | 技能管何时施加、模板管规则、实例管层数与剩余时间；配置值不等于结算值——`nAddRule`/`nDuration:-1` 离开代码无法解释 |
 | [[可破坏场景]] | concept | 软墙可开洞、硬墙打不穿——地图从舞台变成攻防变量；难点在同步、重算与规则可读 |
+| [[How to Fish 联机实现]] | concept | 独立游戏零自建后端：Listen Server + Steam Relay、单人环回同构、60 个 ServerRpc 集中网关、动态物理权威、船双刚体 + 确定性海浪 |
+| [[动态物理权威]] | concept | 谁操作谁临时模拟刚体，其他端 Kinematic 插值；模拟权是可移交的状态，不是固定归服务器 |
 
 ## 游戏新闻
 
