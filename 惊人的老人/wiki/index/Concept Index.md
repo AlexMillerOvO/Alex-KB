@@ -2,7 +2,7 @@
 title: Concept Index
 type: index
 domain: 游戏圈
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 
 # 游戏圈知识库 — Concept Index
@@ -88,6 +88,7 @@ updated: 2026-12-22
 | [[传送门力学]] | concept | 动量守恒把物理定律变成谜题语法；规则越硬，关卡组合越多
 | [[Blinn-Phong 光照模型]] | concept | 半程向量替代反射方向，经验光照模型；不守能量守恒
 | [[装备合成与格子取舍]] | pattern | 6 格不是收纳，是策略阀门；容量上限本身在决定平衡 |
+| [[体素美术（Voxel Art）]] | concept | 三维网格里的小立方体：画面与玩法同构（可逐格挖改），代价是内部面数与分辨率成本 |
 
 ## 游戏新闻
 
