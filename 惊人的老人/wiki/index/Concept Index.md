@@ -2,7 +2,7 @@
 title: Concept Index
 type: index
 domain: 游戏圈
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # 游戏圈知识库 — Concept Index
@@ -89,6 +89,8 @@ updated: 2026-12-24
 | [[Blinn-Phong 光照模型]] | concept | 半程向量替代反射方向，经验光照模型；不守能量守恒
 | [[装备合成与格子取舍]] | pattern | 6 格不是收纳，是策略阀门；容量上限本身在决定平衡 |
 | [[体素美术（Voxel Art）]] | concept | 三维网格里的小立方体：画面与玩法同构（可逐格挖改），代价是内部面数与分辨率成本 |
+| [[阴影贴图]] | concept | 从光源拍深度图再比较——实时阴影主流；Bias、PCF、CSM 都是精度与预算的旋钮
+| [[抗锯齿技术]] | concept | MSAA 锐利吃显存、FXAA 便宜会糊、TAA 稳动但拖影；三条路线是同一个预算问题的三种答案 |
 
 ## 游戏新闻
 
