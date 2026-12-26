@@ -2,7 +2,7 @@
 title: Concept Index
 type: index
 domain: 游戏圈
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 游戏圈知识库 — Concept Index
@@ -91,6 +91,7 @@ updated: 2026-12-25
 | [[体素美术（Voxel Art）]] | concept | 三维网格里的小立方体：画面与玩法同构（可逐格挖改），代价是内部面数与分辨率成本 |
 | [[阴影贴图]] | concept | 从光源拍深度图再比较——实时阴影主流；Bias、PCF、CSM 都是精度与预算的旋钮
 | [[抗锯齿技术]] | concept | MSAA 锐利吃显存、FXAA 便宜会糊、TAA 稳动但拖影；三条路线是同一个预算问题的三种答案 |
+| [[次表面散射（SSS）]] | concept | 光钻进皮肤/蜡/玉石内部再透出；没有它，脸像塑料。预积分查表 / 屏幕空间 / 厚度贴图三条路 |
 
 ## 游戏新闻
 
