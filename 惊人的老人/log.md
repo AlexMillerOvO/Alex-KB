@@ -1798,3 +1798,11 @@ GTA6 的 30 帧取舍不能推广：日报自己也写了「射击/竞速/格斗
   - [[渲染管线]] 增链 → 次表面散射
 - 跳过：暗区 S4 版本、A 股 6 家回购、米哈游账号租售整治、12 月版号（误报不采用）、独立游戏榜的其余条目、Sensor Tower 重复数据。
 - 校验：101 篇 / raw 139 份 / 0 孤儿；Concept Index +1；Source Index +2；Dashboard 101 篇 / 139 份 / 最近更新 2026-12-26。
+
+## [2026-12-27] maintenance | 重写 GitHub README
+
+- 重写仓库根目录 `README.md`：按全局行文要求改为「对象与现状 → 阅读入口 → 仓库结构 → 三层分工 → 资料流程 → 写作约定 → 数据源 → 常用命令 → 方法来源 → 许可」；去掉口号式表述、第一人称自述与陈旧数字。
+- 现状按 2026-12-26 更新：101 篇 Wiki / 139 份 raw / 0 孤儿（`python3 scripts/link_report.py` 实测）；raw 组成按文件计：日报 74、百科 49、arXiv 11、飞书与内部设计文档 5。
+- 补全目录树缺项：`ingest_arxiv.py`、`link_report.py`、`publish.sh`；补上「写作与证据约定」「常用命令」两节，并链到 AGENTS.md、purpose.md 与四份索引。
+- 更正：旧 README 称 karpathy-wiki「未在本仓库中分发」；实际 `惊人的老人/.agents/skills/karpathy-wiki/` 含该技能（MIT LICENSE），已按实际改写。
+- 未改 wiki/raw 正文与索引。
