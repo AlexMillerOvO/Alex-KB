@@ -15,7 +15,7 @@ tags:
   - 关卡设计
   - PCG
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-29
 sources:
   - "[[raw/2026-11-03_arxiv_2605.01783_runtime-evaluation-of-procedural-content-generation-in-an-en.md]]"
   - "[[raw/2026-11-03_arxiv_2603.26782_multiverse-language-conditioned-multi-game-level-blending-vi.md]]"
@@ -119,6 +119,7 @@ Momentum 的工程常数可以直接照抄，这部分比方法论更有用：
 - [[AI 逆向与可防守位置]] — 关卡生成成本降低，同样意味着关卡设计更容易被复刻
 - [[AI 调 NPC 行为]] — 关卡与 NPC 是两个最常被 AI 介入的设计层
 - [[房间程序化生成]] — 同一条线的另一头：两条启发式规则就能生成可玩地牢，可解释性远高于学习模型
+- [[神经网络三层级关键词]] — 用到神经网络时的基础术语：L1 结构 / L2 训练 / L3 大模型各一层
 - [[raw/2026-11-03_feishu_ai核心概念.md]] — 术语背景
 
 ## 开放问题

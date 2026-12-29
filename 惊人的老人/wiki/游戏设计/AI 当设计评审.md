@@ -15,7 +15,7 @@ tags:
   - 设计评审
   - 玩家反馈
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-29
 sources:
   - "[[raw/2026-11-03_arxiv_2610.19213_prefer-from-player-experience-to-personalized-game-refinemen.md]]"
   - "[[raw/2026-11-03_arxiv_2606.01976_cobg-learning-from-player-reviews-to-design-critique-and-rev.md]]"
@@ -119,6 +119,7 @@ CoBG：
 - [[AI 写任务线与世界设定]] — 那篇的「生成/审查分离」与本篇 CoBG 的「评审器门控修订」是同一个原理
 - [[买断制单机的前 90 分钟]] — 都关心「玩家在早期形成判断」，但一篇靠口碑数据、一篇靠体验维度
 - [[raw/2026-11-03_feishu_ai核心概念.md]] — 术语背景
+- [[神经网络三层级关键词]] — LLM judge 的能力与边界从哪来；三层术语表可当作读评审模型论文前的热身
 
 ## 开放问题
 

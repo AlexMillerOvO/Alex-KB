@@ -16,7 +16,7 @@ tags:
   - 强化学习
   - 战斗设计
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-29
 sources:
   - "[[raw/2026-11-03_arxiv_2609.02931_llm-guided-reinforcement-learning-for-adaptive-npc-behavior.md]]"
   - "[[raw/2026-11-03_arxiv_2606.16014_orchestrated-reality-from-role-play-to-living-playable-game.md]]"
@@ -120,6 +120,7 @@ Orchestrated Reality 那边则是形式化：状态 = JSON 实体树，动作 = 
 - [[AI 逆向与可防守位置]] — 战术标签这类行为模式一旦公开演示，同样可被逆向复刻
 - [[有限状态机]] — 没有 LLM 时的传统做法；本篇可看作在 FSM/行为树之上的又一次抽象跃迁
 - [[raw/2026-11-03_feishu_ai核心概念.md]] — 术语背景：Agent / Context / 结构化输出
+- [[神经网络三层级关键词]] — LLM 为什么能「猜出」下一词、温度调的是什么——这张表把词汇按 L1/L2/L3 三层排好
 
 ## 开放问题
 
