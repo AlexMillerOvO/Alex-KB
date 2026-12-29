@@ -206,7 +206,7 @@ Skill 在 `.agents/skills/karpathy-wiki/`，完整规程见其中的 `references
 
 ### 自动化：每日游戏日报 + 游戏百科
 
-数据源：`https://game-industry-daily-86691.app.workbuddy.host/`。
+数据源：`https://game-industry-daily-98399.app.workbuddy.host/`。
 
 站点有两条内容线，**每次都要一起抓**：
 

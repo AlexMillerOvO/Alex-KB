@@ -28,7 +28,7 @@ import urllib.request
 from html import unescape
 from html.parser import HTMLParser
 
-BASE = "https://game-industry-daily-86691.app.workbuddy.host"
+BASE = "https://game-industry-daily-98399.app.workbuddy.host"
 
 # 分享码门禁（2026-11-12 起）：站点对所有固定路径返回 403，除非带上 __wb_rsc cookie。
 # 做法：每次运行开头先用 ?sharecode= 预热一次，换 30 天有效的 cookie，之后所有请求都带它；
